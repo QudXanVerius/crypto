@@ -1,0 +1,19 @@
+{
+  "name": "crypto",
+  "version": "1.7.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/QudXanVerius/crypto.git"
+  },
+  "author": "Aeternyx XanVerius",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/QudXanVerius/crypto/issues"
+  },
+  "homepage": "https://github.com/QudXanVerius/crypto#readme"
+}
